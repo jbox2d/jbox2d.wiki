@@ -401,4 +401,6 @@ public class MJWTest2 extends TestbedTest {
 
 And that's all there is to it! You just add the settings check in the step() function, and you're set!
 
-Remember show your appreciation and donate! 
+---
+
+Remember show your appreciation and [donate](http://jbox2d.org/)! 
